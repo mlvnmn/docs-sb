@@ -46,8 +46,7 @@ export function App() {
                 <Academics
                   program="Bachelor of Computer Application"
                   syllabusNote="The official 4-year BCA scheme and detailed course syllabus for all eight semesters is available for download."
-                  syllabusUrl="https://www.aicte.gov.in/downloads/msyllabus/UG/BCA%20FINAL%2024.09.2024%20(2%20year)_latest.pdf"
-                  syllabusDownloadUrl="/assets/docs/bca-syllabus.pdf"
+                  syllabusDownloadUrl="/assets/docs/bca-syllabus.docx"
                   timetableBoxes={[
                     'BCA 1st Yr A',
                     'BCA 1st Yr B',
@@ -65,6 +64,7 @@ export function App() {
                 <Academics
                   program="M.Sc Computer Science"
                   syllabusNote="The official 2-year M.Sc Computer Science scheme and detailed course syllabus for all four semesters is available for download."
+                  syllabusDownloadUrl="/assets/docs/msc-syllabus.pdf"
                 />
               }
             />

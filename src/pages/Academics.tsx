@@ -9,7 +9,6 @@ import { timetables } from '../data/timetables';
 interface AcademicsProps {
   program: string;
   syllabusNote: string;
-  syllabusUrl?: string;
   syllabusDownloadUrl?: string;
   timetableBoxes?: string[];
 }
@@ -17,7 +16,6 @@ interface AcademicsProps {
 export function Academics({
   program,
   syllabusNote,
-  syllabusUrl,
   syllabusDownloadUrl,
   timetableBoxes,
 }: AcademicsProps) {
@@ -56,19 +54,10 @@ export function Academics({
             <a
               href={syllabusDownloadUrl ?? '#'}
               className="syllabus-btn-primary"
-              download={syllabusDownloadUrl ? `${program} Syllabus.pdf` : undefined}
+              download={syllabusDownloadUrl ? `${program} Syllabus.${syllabusDownloadUrl.split('.').pop()}` : undefined}
             >
               <i className="fa-solid fa-download" />
               Download Syllabus
-            </a>
-            <a
-              href={syllabusUrl ?? '#'}
-              className="syllabus-btn-secondary"
-              target={syllabusUrl ? '_blank' : undefined}
-              rel={syllabusUrl ? 'noopener noreferrer' : undefined}
-            >
-              <i className="fa-solid fa-arrow-up-right-from-square" />
-              View Online
             </a>
           </div>
         </div>
