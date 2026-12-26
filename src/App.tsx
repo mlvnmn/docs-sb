@@ -46,7 +46,7 @@ export function App() {
                 <Academics
                   program="Bachelor of Computer Application"
                   syllabusNote="The official 4-year BCA scheme and detailed course syllabus for all eight semesters is available for download."
-                  syllabusDownloadUrl="/assets/docs/bca-syllabus.docx"
+                  syllabusDownloadUrl="/assets/docs/bca-syllabus.pdf"
                   timetableBoxes={[
                     'BCA 1st Yr A',
                     'BCA 1st Yr B',
